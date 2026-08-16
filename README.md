@@ -1,3 +1,5 @@
+
+
 # 官网已经支持简体中文，故此项目归档。
 
 最近发现官网账号设置里有切换语言的功能，里面能选择简体中文但是并不是很完善。
@@ -39,7 +41,7 @@ Modrinth-ChineseTranslated 是一个用于Ai翻译汉化 Modrinth 网页的用�
 - **Prettier** 用于代码格式化
 
 > [!NOTE]
-> 在修改代码后请用 Markdownlint 和 Prettier 扩展格式化代码，并确保代码风格。
+> 在修改代码后请用 Markdownlint 和 Prettier 扩展格式化代码，并确保代码风格。建议直接打开项目根目录的 `.vscode/extensions.json` 一键安装推荐的 VSCode 插件。
 
 ## 开源协议
 
